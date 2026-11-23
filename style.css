@@ -1,17 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&display=swap');
 
-body{
+body {
     background-color: rgb(0, 0, 0);
     margin: 0;
     font-family: "Edu QLD Hand";
     color: #000000;
 }
-main{
-    padding: 30px;
+
+main {
+    padding: 2.5em 0;
     margin: auto;
+    width: 90%;
+    max-width: 56rem;
 }
 
-.excusa{
+.excusa {
     color: crimson;
     font-size: 1.25rem;
     font-weight: bold;
@@ -19,32 +22,35 @@ main{
     margin-bottom: 20px;
 }
 
-.excusa h3{
+.excusa h3 {
     color: crimson;
     font-size: 1.5rem;
     margin-top: 0;
 }
 
-header{
+header {
     padding: 40px;
     text-align: center;
     color: white;
 }
 
-nav{
+nav {
     background-color: #444;
-    padding: 16px;
-    text-align: center;
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1em;
 }
-nav a{
+
+nav a {
     color: white;
     text-decoration: none;
-    margin: 0 12px;
     font-size: 1.2rem;
     font-weight: bold;
 }
 
-nav a:hover{
+nav a:hover {
     color: crimson;
 }
 
@@ -53,59 +59,59 @@ h1 {
     font-size: 3em;
 }
 
-p{
+p {
     color: crimson;
     line-height: 1.5;
 }
 
-#intro{
+#intro {
     color: crimson;
     background-color: white;
 }
 
-#estado h2{
+#estado h2 {
     color: crimson;
     background-color: white;
 }
 
-header p{
+header p {
     font-size: 1.2rem;
     font-weight: bold;
 }
 
-h2{
+h2 {
     color: crimson;
     font-size: 1.5rem;
 }
 
-section{
+section {
     margin-bottom: 20px;
     padding: 20px;
     background-color: ghostwhite;
     border-radius: 10px;
 }
 
-.intro{
+.intro {
     background-color: white;
 }
 
-#functionamiento{
+#functionamiento {
     color: pink;
 }
 
-footer{
+footer {
     padding: 20px;
     text-align: center;
     background-color: #333;
     color: white;
 }
 
-#funcionamiento{
+#funcionamiento {
     color: crimson;
     background-color: white;
 }
 
-button{
+button {
     background-color: crimson;
     color: white;
     border: none;
@@ -115,69 +121,76 @@ button{
 }
 
 .comprobador summary {
-  display: inline-block;
-  padding: 8px 14px;
-  background: #333;
-  color: white;
-  border-radius: 5px;
-  cursor: pointer;
-  list-style: none;
+    display: inline-block;
+    padding: 8px 14px;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    list-style: none;
 }
 
 .comprobador p {
-  margin-top: 10px;
+    margin-top: 10px;
 }
 
 .evidencias img {
-  max-width: 30%;
-  height: 10%;
-  border-radius: 10px;
-  margin-top: 10px;
-  display: block;
+    max-width: 30%;
+    height: 10%;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: block;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 .evidencia {
-  background-color: #010000;
-  padding: 10px;
-  margin: 1.5em 0;
-  /*border-width: 0.15em;
+    background-color: #010000;
+    padding: 10px;
+    margin: 1.5em 0;
+    /*border-width: 0.15em;
   border-style: solid;
   border-color: #ccc; */
-  border: 0.15em solid #ccc;
+    border: 0.15em solid #ccc;
+    color: white;
 }
 
 .evidencia figcaption {
-  font-size: 0.9em;
-  font-weight: bold;
-}
-
-.expediente-header{
-    background-image: url("img/carpeta.jpg");
-}
-
-.panel-recomendaciones{
-    Margin-top: 20px;
-    display: flex;
-    justify-content: space-between;
-}
-
-.justificante{
+    font-size: 0.9em;
     font-weight: bold;
 }
 
-.contacto{
-    text-color: crimson;
+.expediente-header {
+    background-image: url("img/carpeta.jpg");
+}
+
+.panel-recomendaciones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.justificante {
+    font-weight: bold;
+}
+
+.contacto {
+    color: crimson;
     display: inline-block;
     background-color: yellow;
     padding: 10px;
 }
 
-.expediente-header{
-    position:relative
+.expediente-header {
+    position: relative
 }
 
-.clasificado{
-    position:absolute;
+.clasificado {
+    position: absolute;
     top: 1em;
     right: 1em;
     background-color: crimson;
@@ -187,8 +200,8 @@ button{
     font-weight: bold;
 }
 
-.aviso{
-    position:fixed;
+.aviso {
+    position: fixed;
     right: 1em;
     bottom: 1em;
     background-color: grey;
@@ -197,7 +210,7 @@ button{
     border: .1em solid white;
 }
 
-.float{
+.float {
     float: left;
     width: 12em;
     margin-right: 1em;
@@ -205,60 +218,118 @@ button{
     border: .15em solid yellow;
 }
 
-.evidencias{
+.evidencias {
     overflow: auto;
 }
 
-.campo{
+.campo {
     display: flex;
     flex-direction: column;
     margin-bottom: 1em;
 }
 
-.form-escusa{
+.form-escusa {
     display: flex;
     flex-direction: column;
     gap: 1em;
 }
 
-.campo > label, fieldset > legend{
+.campo>label,
+fieldset>legend {
     font-weight: bold;
     display: block;
 }
 
-input[type="text"], input[type="email"],input[type="date"], textarea, select{
+input[type="text"],
+input[type="email"],
+input[type="date"],
+textarea,
+select {
     padding: .5em;
     border: .1em solid #ccc;
     border-radius: .3em;
     font-size: 1em;
 }
 
-textarea{
+textarea {
     resize: vertical;
 }
 
-input:focus, select:focus, textarea:focus{
+input:focus,
+select:focus,
+textarea:focus {
     outline: none;
     border-color: crimson;
     box-shadow: 0 0 5px crimson;
 }
 
-fieldset.campo{
+fieldset.campo {
     border: .1em solid #ccc;
     border-radius: .3em;
     padding: 1em;
 }
 
-fieldset.campo label{
+fieldset.campo label {
     display: block;
     margin-bottom: .5em;
 }
 
-.form-escusa button{
+.form-escusa button {
     display: inline-block;
     padding: .5em 1em;
     background-color: crimson;
     color: white;
     border: 0.12em solid white;
     cursor: pointer;
+}
+
+@media (max-width: 48rem) {
+    body {
+        font-size: 0.9rem;
+    }
+
+    .panel-recomendaciones {
+        flex-direction: column;
+    }
+
+    .grid-evidencias {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    header{
+        padding: 2.5em 1.5em;
+    }
+
+    section {
+        padding: 1.5em;
+    }
+
+    .clasificado {
+       position: static;
+       display: inline-block;
+       margin-bottom: 1em;
+    }
+
+    .evidencia-jane{
+        width: 100%;
+        float: none;
+        margin: 0;
+        margin-bottom: 1em;
+    }
+
+    .aviso-sistema{
+        left: 1em;
+        right: 1em;
+        bottom: 1em;
+        text-align: center;
+    }
 }
