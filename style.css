@@ -1,243 +1,115 @@
 @import url('https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&display=swap');
 
+:root {
+    color-scheme: light;
+    --rojo: #b5123b;
+    --fondo: #111;
+    --panel: #f8f8ff;
+    --texto: #242424;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: rgb(0, 0, 0);
     margin: 0;
-    font-family: "Edu QLD Hand";
-    color: #000000;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: 'Edu QLD Hand', system-ui, sans-serif;
+    line-height: 1.55;
+}
+
+.site-header,
+.expediente-header {
+    padding: 2.5rem 1.5rem;
+    color: white;
+    text-align: center;
+}
+
+.site-header h1,
+h1 {
+    color: var(--rojo);
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.15;
+}
+
+.site-header p,
+.expediente-header p {
+    color: white;
+    font-size: 1.15rem;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.25rem;
+    padding: 1rem;
+    background: #444;
+}
+
+.site-nav a,
+.site-footer a {
+    color: white;
+    font-weight: 700;
+}
+
+a:hover {
+    color: var(--rojo);
 }
 
 main {
-    padding: 2.5em 0;
+    width: min(92%, 56rem);
     margin: auto;
-    width: 90%;
-    max-width: 56rem;
+    padding: 2rem 0;
+}
+
+.panel,
+section {
+    margin: 0 0 1.25rem;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background: var(--panel);
+}
+
+h2,
+h3 {
+    color: var(--rojo);
+}
+
+.excusa-lista {
+    display: grid;
+    gap: 1rem;
 }
 
 .excusa {
-    color: crimson;
-    font-size: 1.25rem;
-    font-weight: bold;
-    padding: 10px;
-    margin-bottom: 20px;
+    padding: 1rem;
+    border-left: 0.3rem solid var(--rojo);
+    background: white;
 }
 
 .excusa h3 {
-    color: crimson;
-    font-size: 1.5rem;
     margin-top: 0;
 }
 
-header {
-    padding: 40px;
-    text-align: center;
-    color: white;
+label,
+legend {
+    font-weight: 700;
 }
 
-nav {
-    background-color: #444;
-    padding: 1em;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 1em;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 1.2rem;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: crimson;
-}
-
-h1 {
-    color: crimson;
-    font-size: 3em;
-}
-
-p {
-    color: crimson;
-    line-height: 1.5;
-}
-
-#intro {
-    color: crimson;
-    background-color: white;
-}
-
-#estado h2 {
-    color: crimson;
-    background-color: white;
-}
-
-header p {
-    font-size: 1.2rem;
-    font-weight: bold;
-}
-
-h2 {
-    color: crimson;
-    font-size: 1.5rem;
-}
-
-section {
-    margin-bottom: 20px;
-    padding: 20px;
-    background-color: ghostwhite;
-    border-radius: 10px;
-}
-
-.intro {
-    background-color: white;
-}
-
-#functionamiento {
-    color: pink;
-}
-
-footer {
-    padding: 20px;
-    text-align: center;
-    background-color: #333;
-    color: white;
-}
-
-#funcionamiento {
-    color: crimson;
-    background-color: white;
-}
-
-button {
-    background-color: crimson;
-    color: white;
-    border: none;
-    cursor: pointer;
-    font-size: 1rem;
-    padding: 5px;
-}
-
-.comprobador summary {
-    display: inline-block;
-    padding: 8px 14px;
-    background: #333;
-    color: white;
-    border-radius: 5px;
-    cursor: pointer;
-    list-style: none;
-}
-
-.comprobador p {
-    margin-top: 10px;
-}
-
-.evidencias img {
-    max-width: 30%;
-    height: 10%;
-    border-radius: 10px;
-    margin-top: 10px;
-    display: block;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-.evidencia {
-    background-color: #010000;
-    padding: 10px;
-    margin: 1.5em 0;
-    /*border-width: 0.15em;
-  border-style: solid;
-  border-color: #ccc; */
-    border: 0.15em solid #ccc;
-    color: white;
-}
-
-.evidencia figcaption {
-    font-size: 0.9em;
-    font-weight: bold;
-}
-
-.expediente-header {
-    background-image: url("img/carpeta.jpg");
-}
-
-.panel-recomendaciones {
-    margin-top: 20px;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-}
-
-.justificante {
-    font-weight: bold;
-}
-
-.contacto {
-    color: crimson;
-    display: inline-block;
-    background-color: yellow;
-    padding: 10px;
-}
-
-.expediente-header {
-    position: relative
-}
-
-.clasificado {
-    position: absolute;
-    top: 1em;
-    right: 1em;
-    background-color: crimson;
-    color: white;
-    padding: 0.4em 0.7em;
-    border: 0.15em solid white;
-    font-weight: bold;
-}
-
-.aviso {
-    position: fixed;
-    right: 1em;
-    bottom: 1em;
-    background-color: grey;
-    color: ghostwhite;
-    padding: .6em 1em;
-    border: .1em solid white;
-}
-
-.float {
-    float: left;
-    width: 12em;
-    margin-right: 1em;
-    margin-bottom: .5em;
-    border: .15em solid yellow;
-}
-
-.evidencias {
-    overflow: auto;
+.form-excusa {
+    display: grid;
+    gap: 1rem;
 }
 
 .campo {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 1em;
-}
-
-.form-escusa {
-    display: flex;
-    flex-direction: column;
-    gap: 1em;
-}
-
-.campo>label,
-fieldset>legend {
-    font-weight: bold;
-    display: block;
+    display: grid;
+    gap: 0.35rem;
 }
 
 input[type="text"],
@@ -245,10 +117,11 @@ input[type="email"],
 input[type="date"],
 textarea,
 select {
-    padding: .5em;
-    border: .1em solid #ccc;
-    border-radius: .3em;
-    font-size: 1em;
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #aaa;
+    border-radius: 0.35rem;
+    font: inherit;
 }
 
 textarea {
@@ -256,80 +129,146 @@ textarea {
 }
 
 input:focus,
+textarea:focus,
 select:focus,
-textarea:focus {
-    outline: none;
-    border-color: crimson;
-    box-shadow: 0 0 5px crimson;
+a:focus,
+button:focus,
+summary:focus {
+    outline: 3px solid #e58aa2;
+    outline-offset: 2px;
 }
 
-fieldset.campo {
-    border: .1em solid #ccc;
-    border-radius: .3em;
-    padding: 1em;
+fieldset {
+    display: grid;
+    gap: 0.5rem;
+    border: 1px solid #aaa;
+    border-radius: 0.35rem;
+    padding: 1rem;
 }
 
-fieldset.campo label {
-    display: block;
-    margin-bottom: .5em;
+fieldset label,
+.check-label {
+    font-weight: 400;
 }
 
-.form-escusa button {
+.check-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+button,
+.comprobador summary {
     display: inline-block;
-    padding: .5em 1em;
-    background-color: crimson;
+    width: fit-content;
+    padding: 0.65rem 1rem;
+    border: 0;
+    border-radius: 0.35rem;
+    background: var(--rojo);
     color: white;
-    border: 0.12em solid white;
+    font: inherit;
+    font-weight: 700;
     cursor: pointer;
 }
 
-@media (max-width: 48rem) {
-    body {
-        font-size: 0.9rem;
-    }
+button:hover,
+.comprobador summary:hover {
+    background: #810c2a;
+}
 
-    .panel-recomendaciones {
+.comprobador {
+    margin-top: 1rem;
+}
+
+.comprobador p {
+    margin-bottom: 0;
+}
+
+.site-footer {
+    padding: 1.5rem;
+    background: #333;
+    color: white;
+    text-align: center;
+}
+
+.site-footer p {
+    margin-top: 0;
+}
+
+.aviso {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.5rem 0.8rem;
+    border: 1px solid white;
+    border-radius: 0.35rem;
+    background: #555;
+    color: white;
+}
+
+.expediente-header {
+    position: relative;
+    min-height: 13rem;
+    background:
+        linear-gradient(#0008, #0008),
+        url('img/carpeta.jpg') center / cover;
+}
+
+.clasificado {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.35rem 0.65rem;
+    border: 2px solid white;
+    background: var(--rojo);
+    color: white;
+    font-weight: 700;
+}
+
+.grid-evidencias {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.evidencia {
+    margin: 0;
+    padding: 0.75rem;
+    border: 2px solid #ccc;
+    border-radius: 0.5rem;
+    background: #111;
+    color: white;
+}
+
+.evidencia img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.25rem;
+}
+
+.evidencia figcaption {
+    padding-top: 0.5rem;
+    font-weight: 700;
+}
+
+.confirmacion .recibida {
+    margin-top: 10vh;
+}
+
+@media (max-width: 48rem) {
+    .site-nav {
         flex-direction: column;
+        align-items: center;
     }
 
     .grid-evidencias {
         grid-template-columns: 1fr;
     }
 
-    nav {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    h1 {
-        font-size: 2.5em;
-    }
-
-    header{
-        padding: 2.5em 1.5em;
-    }
-
-    section {
-        padding: 1.5em;
-    }
-
-    .clasificado {
-       position: static;
-       display: inline-block;
-       margin-bottom: 1em;
-    }
-
-    .evidencia-jane{
-        width: 100%;
-        float: none;
-        margin: 0;
-        margin-bottom: 1em;
-    }
-
-    .aviso-sistema{
-        left: 1em;
-        right: 1em;
-        bottom: 1em;
+    .aviso {
+        left: 1rem;
+        right: 1rem;
         text-align: center;
     }
 }

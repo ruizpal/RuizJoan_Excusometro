@@ -1,61 +1,51 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente | Excusómetro</title>
     <link rel="stylesheet" href="../style.css">
-    <title>Expediente</title>
 </head>
-
 <body class="expediente">
-
     <header class="expediente-header">
-        <span class="clasificado">
-            Clasificado
-        </span>
+        <span class="clasificado">Clasificado</span>
         <h1>Expediente de excusa</h1>
-        <p>Detalles y evidencias relacionadas con la excusa "Estaba enfermo".</p>
+        <p>Detalles y evidencias relacionadas con la excusa «Estaba enfermo».</p>
     </header>
 
-    <h1>algo inventado</h1>
-    <h2>extender cuando haya tiempo</h2>
+    <main>
+        <section class="panel evidencias">
+            <h2>Evidencias</h2>
+            <p>El Excusómetro ha recopilado las siguientes evidencias relacionadas con la excusa.</p>
 
-    <section class="evidencias">
+            <div class="grid-evidencias">
+                <figure class="evidencia">
+                    <img src="../img/Jane.jpg" alt="Imagen de Patrick Jane">
+                    <figcaption>
+                        Patrick Jane, estudiante que presentó la excusa «Estaba enfermo».
+                    </figcaption>
+                </figure>
 
-        <img src="../img/Jane.jpg" alt="Evidencia Jane" class="float">
-        <h2>Evidencias</h2>
-        <p>El Excusómetro ha recopilado las siguientes evidencias relacionadas con la excusa "Estaba enfermo":</p>
-        <figure class="evidencia">
-            <img src="../img/Jane.jpg" alt="Evidencia jane">
-            <figcaption>Patrick Jane, estudiante que presentó la excusa "Estaba enfermo".</figcaption>
-        </figure>
-        <figure class="evidencia">
-            <img src="../img/cbr.jpg" alt="Evidencia cbr">
-            <figcaption>CBR, evidencia relacionada con la excusa "Estaba enfermo".</figcaption>
-        </figure>
-    </section>
+                <figure class="evidencia">
+                    <img src="../img/cbr.jpg" alt="Imagen relacionada con el expediente CBR">
+                    <figcaption>CBR, evidencia relacionada con la excusa.</figcaption>
+                </figure>
+            </div>
+        </section>
 
-
-    <section class="recomendaciones">
-        <div class="panel-recomendaciones">
+        <section class="panel recomendaciones">
             <h2>Recomendaciones</h2>
-            <p>El Excusómetro recomienda que se tomen las siguientes acciones para gestionar la excusa "Estaba enfermo":</p>
-            <span class="justificante">Verificar la autenticidad del justificante médico.</span>
-            <span class="contacto">Contactar al estudiante para obtener más detalles sobre su estado de salud.</span>
-        </div>
-        <h2>Recomendaciones</h2>
-        <p>El Excusómetro recomienda que se tomen las siguientes acciones para gestionar la excusa "Estaba enfermo":</p>
-        <ul>
-            <li>Verificar la autenticidad del justificante médico.</li>
-            <li>Contactar al estudiante para obtener más detalles sobre su estado de salud.</li>
-            <li>Registrar la excusa en el sistema académico para futuras referencias.</li>
-        </ul>
-    </section>
+            <p>El Excusómetro recomienda las siguientes acciones para gestionar la excusa:</p>
+            <ul>
+                <li>Verificar la autenticidad del justificante médico.</li>
+                <li>Contactar al estudiante para obtener más detalles sobre su estado de salud.</li>
+                <li>Registrar la excusa en el sistema académico para futuras referencias.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="../index.html">Volver al inicio</a>
+    </footer>
 </body>
-
-<footer>
-    <a href="../index.html">volver</a>
-</footer>
-
 </html>

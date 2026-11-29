@@ -1,178 +1,194 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Excusómetro: Detector de excusas académicas.">
-    <meta name="keywords" content="excusas, detector, académico, supervisión">
-    <link rel="shortcut icon" href="img/robot-solid-full.svg" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Excusómetro: análisis humorístico de excusas académicas.">
     <title>Excusómetro</title>
+    <link rel="icon" href="img/robot-solid-full.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
+    <header class="site-header">
         <h1>Excusómetro</h1>
         <p>Excusas que necesitan supervisión profesional</p>
     </header>
 
-    <nav>
+    <nav class="site-nav" aria-label="Navegación principal">
         <a href="#intro">¿Qué es el Excusómetro?</a>
         <a href="#funcionamiento">Cómo funciona</a>
         <a href="#estado">Estado del sistema</a>
-        <a href="#comprueba-tu-excusa">Comprueba tu excusa</a>
-        <a href="#comprueba-tu-excusa">Registro de excusas</a>
+        <a href="#comprobador">Comprueba tu excusa</a>
+        <a href="#registro">Registro de excusas</a>
     </nav>
 
     <main>
-        <section id="intro">
+        <section id="intro" class="panel">
             <h2>¿Qué es el Excusómetro?</h2>
-            <p>Analiza excusas académicas y proporciona recomendaciones para su gestión.</p>
+            <p>Analiza excusas académicas y ofrece recomendaciones para gestionarlas.</p>
 
-            <artcle class="excusa">
-                <h3>No se guardo</h3>
-                <p>El Excusómetro detectó que la excusa "No se guardo" es inválida y requiere supervisión adicional.</p>
+            <div class="excusa-lista">
+                <article class="excusa">
+                    <h3>No se guardó</h3>
+                    <p>El Excusómetro considera que esta excusa necesita supervisión adicional.</p>
                 </article>
 
                 <article class="excusa">
                     <h3>Estaba enfermo</h3>
-                    <p>El Excusómetro detectó que la excusa "Estaba enfermo" es válida y no requiere supervisión
-                        adicional.</p>
+                    <p>El Excusómetro considera que esta excusa es válida y no requiere supervisión adicional.</p>
                     <a href="paginas/expediente.html">Ver expediente</a>
                 </article>
 
                 <article class="excusa">
-                    <h3>Se lo comio el perro</h3>
-                    <p>El Excusómetro detectó que la excusa "Se lo comio el perro" es inválida y requiere supervisión
-                        adicional.</p>
+                    <h3>Se lo comió el perro</h3>
+                    <p>El Excusómetro considera que esta excusa necesita supervisión adicional.</p>
                 </article>
-
-                <!--ul>
-                <li>No se guardo</li>
-                <li>Estaba enfermo</li>
-                <li>Se lo comio el perro</li>
-                <li>Se me olvido</li>
-                <li>Se me perdio</li>
-            </ul-->
+            </div>
         </section>
 
-        <section id="funcionamiento">
+        <section id="funcionamiento" class="panel">
             <h2>Cómo funciona</h2>
-            <p>El Excusómetro utiliza algoritmos avanzados para evaluar la validez y pertinencia de las excusas
-                presentadas.</p>
+            <p>El Excusómetro evalúa, con fines humorísticos, la validez y pertinencia de las excusas presentadas.</p>
             <ol>
                 <li>Recibe la excusa académica.</li>
-                <li>Analiza la veracidad.</li>
-                <li>Analiza la gravedad.</li>
-                <li>Genera un reporte de supervisión.</li>
+                <li>Analiza la explicación.</li>
+                <li>Valora el nivel de dramatismo.</li>
+                <li>Genera una recomendación.</li>
             </ol>
         </section>
-        <section id="estado">
+
+        <section id="estado" class="panel">
             <h2>Estado del sistema</h2>
-            <p>sistema preparado para recibir excusas académicas y generar reportes de supervisión.</p>
-            <p>Estadisticas funcionamiento</p>
-            <li>Excusas analizadas: 150</li>
-            <li>Excusas válidas: 90</li>
-            <li>Excusas inválidas: 60</li>
+            <p>El sistema está preparado para recibir excusas académicas y generar recomendaciones.</p>
+            <h3>Estadísticas de funcionamiento</h3>
+            <ul>
+                <li>Excusas analizadas: 150</li>
+                <li>Excusas válidas: 90</li>
+                <li>Excusas que requieren revisión: 60</li>
+            </ul>
+        </section>
+
+        <section id="comprobador" class="panel">
+            <h2>Comprueba tu excusa</h2>
+            <label for="excusa-comprobador">Introduce tu excusa:</label>
+            <input
+                type="text"
+                id="excusa-comprobador"
+                name="excusa-comprobador"
+                placeholder="Escribe aquí tu excusa"
+            >
+
+            <details class="comprobador">
+                <summary>Comprobar</summary>
+                <p>🤔 Excusa sospechosa… El jurado estudiantil tiene dudas.</p>
+            </details>
+        </section>
+
+        <section id="registro" class="panel">
+            <h2>Registro de excusas</h2>
+            <p>Completa los datos para preparar el registro de tu excusa.</p>
+
+            <form action="paginas/recibida.html" method="get" class="form-excusa">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input
+                        id="nombre"
+                        name="nombre"
+                        type="text"
+                        required
+                        minlength="2"
+                        maxlength="50"
+                        autocomplete="name"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico:</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente:</label>
+                    <input id="fecha" name="fecha" type="date" required>
+                </div>
+
+                <div class="campo">
+                    <label for="drama">Nivel de dramatismo:</label>
+                    <select name="drama" id="drama" required>
+                        <option value="">Selecciona un nivel</option>
+                        <option value="bajo">Bajo</option>
+                        <option value="medio">Medio</option>
+                        <option value="alto">Alto</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Categoría principal</legend>
+                    <label>
+                        <input type="radio" name="categoria" value="tecnico" required>
+                        Problema técnico
+                    </label>
+                    <label>
+                        <input type="radio" name="categoria" value="salud">
+                        Problema de salud
+                    </label>
+                    <label>
+                        <input type="radio" name="categoria" value="personal">
+                        Problema personal
+                    </label>
+                    <label>
+                        <input type="radio" name="categoria" value="otro">
+                        Otro
+                    </label>
+                </fieldset>
+
+                <div class="campo">
+                    <label class="check-label" for="confirmacion">
+                        <input
+                            id="confirmacion"
+                            type="checkbox"
+                            name="confirmacion"
+                            value="confirmado"
+                            required
+                        >
+                        Confirmo que esta declaración describe los hechos.
+                    </label>
+                </div>
+
+                <div class="campo">
+                    <label for="declaracion-completa">Declaración completa:</label>
+                    <textarea
+                        id="declaracion-completa"
+                        name="declaracion"
+                        required
+                        minlength="10"
+                        maxlength="200"
+                        rows="6"
+                    ></textarea>
+                </div>
+
+                <button type="submit">Enviar registro</button>
+            </form>
         </section>
     </main>
 
-    <!--section id="comprueba tu excusa">
-        <h2>Comprueba tu excusa</h2>
-        <form action="#" method="post">
-            <label for="excusa">Introduce tu excusa:</label>
-            <input type="text" id="excusa" name="excusa" required>
-            <button type="submit">Comprobar</button>
-            <action id="resultado"></action>
-        
-        </form>
-    </section-->
-
-    <section id="comprueba-tu-excusa">
-        <h2>Comprueba tu excusa</h2>
-
-        <label for="excusa">Introduce tu excusa:</label>
-        <input type="text" id="excusa" name="excusa">
-
-        <details class="comprobador">
-            <summary>Comprobar</summary>
-            <p>🤔 Excusa sospechosa… El jurado estudiantil tiene dudas.</p>
-        </details>
-    </section>
-
-    <section class="registro">
-        <h2>Registro de excusas</h2>
-        <p>El Excusómetro mantiene un registro de todas las excusas analizadas,
-        <form action="" class="form-escusa">
-            <div class="campo">
-                <label for="nombre">Nombre:</label>
-                <input id="nombre" type="text" required minlength="2" maxlength="50">
-            </div>
-            <div class="campo">
-                <label for="email">Email:</label>
-                <input id="email" type="email" required>
-            </div>
-            <div class="campo">
-                <label for="fecha">Fecha del incidente:</label>
-                <input id="fecha" type="date" required>
-            </div>
-            <div class="campo">
-                <label for="drama">Nivel de dramatismo:</label>
-                <select name="drama" id="drama" required>
-                    <option value="">Selecciona un nivel</option>
-                    <option value="bajo">Bajo</option>
-                    <option value="medio">Medio</option>
-                    <option value="alto">Alto</option>
-                </select>
-            </div>
-            <fieldset>
-                <legend>Categoría principal</legend>
-                <label for="">
-                    <input type="radio" name="categoria" value="organizacion" required>
-                    problema técnico
-                </label>
-                <label for="">
-                    <input type="radio" name="categoria" value="salud" required>
-                    problema de salud
-                </label>
-                <label for="">
-                    <input type="radio" name="categoria" value="personal" required>
-                    problema personal
-                </label>
-                <label for="">
-                    <input type="radio" name="categoria" value="otro" required>
-                    otro
-                </label>
-            </fieldset>
-
-            <div class="campo">
-                <label for="">
-                    <input type="checkbox" name="declaracion" required>
-                    Confirmo que esta es la informacion de los hechos
-                </label>
-            </div>
-
-            <div class="campo">
-                <label for="excusa">Declaracion completa:</label>
-                <textarea id="excusa" name="excusa" required minlength="10" maxlength="200" rows="6" required></textarea>
-            </div>
-
-            <button type="submit">Enviar registro</button>
-        </form>
-
-    </section>
-
-    <footer>
-        <p> 2026 Excusómetro. Todos los derechos reservados.</p>
-        <a href="https://github.com/ruizpal/RuizJoan_Excusometro/tree/desarrollo" target="_blank">Codigo fuente en
-            Github</a>
+    <footer class="site-footer">
+        <p>© 2026 Excusómetro. Todos los derechos reservados.</p>
+        <a
+            href="https://github.com/ruizpal/RuizJoan_Excusometro/tree/desarrollo"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Código fuente en GitHub
+        </a>
     </footer>
 
-    <div class="aviso">
-        sistema operativo
-    </div>
+    <div class="aviso" role="status">Sistema operativo</div>
 </body>
-
 </html>
